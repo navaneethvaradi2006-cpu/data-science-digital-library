@@ -238,7 +238,7 @@ function logout() {
 
     if (confirmLogout) {
 
-        window.location.href = "index.html";
+        window.location.href = "ds-login.html";
 
     }
 

@@ -1,94 +1,180 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Science Digital Library</title>
-    <link rel="stylesheet" href="script.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBU Digital Learning Portal</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #312e81, #7c3aed, #db2777);
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 25px 15px;
+    background: #ffffff18;
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #ffffff30;
+}
+
+header h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #ede9fe;
+}
+
+main {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    padding: 45px 20px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.heading p {
+    color: #f3e8ff;
+    font-size: 16px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 22px;
+    background: #ffffffed;
+    color: #1e1b4b;
+    text-decoration: none;
+    box-shadow: 0 12px 30px #1e1b4b40;
+    border: 2px solid #ffffff80;
+    transition: 0.35s;
+}
+
+.option:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 18px 35px #1e1b4b60;
+}
+
+.option:first-of-type {
+    border-left: 7px solid #06b6d4;
+}
+
+.option:last-of-type {
+    border-left: 7px solid #a855f7;
+}
+
+.icon {
+    font-size: 48px;
+}
+
+.option h2 {
+    margin-bottom: 9px;
+    font-size: 22px;
+}
+
+.option p {
+    color: #64748b;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.arrow {
+    margin-left: auto;
+    font-size: 30px;
+    color: #7c3aed;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #ede9fe;
+    font-size: 13px;
+}
+
+@media(max-width: 500px) {
+    .heading h1 {
+        font-size: 30px;
+    }
+
+    .option {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .icon {
+        font-size: 35px;
+    }
+
+    .option h2 {
+        font-size: 18px;
+    }
+}
+</style>
 </head>
 
-<body class="login-page">
+<body>
 
-    <div class="background-shape shape-one"></div>
-    <div class="background-shape shape-two"></div>
-    <div class="background-shape shape-three"></div>
+<header>
+    <h2>🎓 MBU Digital Learning Portal</h2>
+    <p>Mohan Babu University</p>
+</header>
 
-    <div class="login-container">
-
-        <div class="login-left">
-
-            <img src="images/mabu-logo.png" class="mbu-logo" alt="Mohan Babu University">
-
-            <div class="welcome-content">
-                <div class="library-icon">📚</div>
-
-                <h1>Data Science</h1>
-                <h2>Digital Library</h2>
-
-                <p>
-                    Your smart learning space for Data Science,
-                    Python, Machine Learning, Statistics and more.
-                </p>
-
-                <div class="feature-list">
-                    <div>✓ Data Science Modules</div>
-                    <div>✓ Lab Assignments & GitHub Projects</div>
-                    <div>✓ Learning Resources</div>
-                    <div>✓ Data Science Tools</div>
-                    <div>✓ AI Learning Assistant</div>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="login-right">
-
-            <div class="login-card">
-
-                
-<div class="profile-circle">
-    <img src="images/navaneeth.jpg" alt="Student Profile"
-     style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
-</div>
-
-
-                <h2>Welcome to Digital Library! </h2>
-
-                <p class="login-subtitle">
-                    Access your Data Science learning materials,
-                    lab assignments and study resources.
-                </p>
-
-                <div class="demo-login">
-
-                    <p>Student Details</p>
-
-                    <div class="demo-details">
-                        <span>Register No:</span>
-                        <strong>24102A030133</strong>
-                    </div>
-
-                    <div class="demo-details">
-                        <span>Student:</span>
-                        <strong>Varadi Navaneeth</strong>
-                    </div>
-
-                </div>
-
-                <a href="dashboard.html" class="login-btn" style="display: flex; justify-content: center; align-items: center; gap: 10px; text-decoration: none; box-sizing: border-box;">
-                    Enter Dashboard <span>→</span>
-                </a>
-
-                <div class="login-footer">
-                    <p>Mohan Babu University</p>
-                    <span>Data Science Department • 2026-27</span>
-                </div>
-
-            </div>
-
-        </div>
-
+<main>
+    <div class="heading">
+        <h1>Welcome! 🚀</h1>
+        <p>Your Learning Journey Starts Here</p>
+        <p>Choose your platform to explore and learn.</p>
     </div>
+
+    <a class="option" href="ds-login.html">
+        <div class="icon">📊</div>
+        <div>
+            <h2>Data Science</h2>
+            <p>Digital Library, Modules, Labs, Tools and Resources</p>
+        </div>
+        <div class="arrow">➜</div>
+    </a>
+
+    <a class="option" href="cloud.html">
+        <div class="icon">☁️</div>
+        <div>
+            <h2>Cloud Computing</h2>
+            <p>Cloud Modules, Virtualization, Storage and Cloud Labs</p>
+        </div>
+        <div class="arrow">➜</div>
+    </a>
+</main>
+
+<footer>
+    © 2026 Mohan Babu University | Digital Learning Portal
+</footer>
 
 </body>
 </html>
